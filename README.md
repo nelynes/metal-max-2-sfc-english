@@ -72,7 +72,7 @@ Thanks also to:
 
 The whole script is human made and human reviewed. I inspected every line by hand, including the ones I cross-referenced with the Metal Dreamers translations. I made all the additional pixel art, and supporting text. Creativity should stay with humans.
 
-An AI assistant was used only on the technical side and only if I failed first. It helped me take the game apart, pointed me at the correct places to make changes. I barely know any Assembly. If I got stuck, or I created a huge date overflow, I asked for assistance fro overcome it. I wanted this patch to also serve as a tool for me to begin my journey into ROM hacking, and teach myself the tools. 
+When creating the actual bps patch, I hit some snags, like breaking the memory of the snes rom. In those cases, I asked an assistant how could I fix it, or where to find information of how to fix it. It wrote no code itself. But I want to be fully transparent, because even just that these days will qualify it for some people.
 
 ## Terms
 
