@@ -57,8 +57,6 @@ Found something else? Please open an issue, if you can with a screenshot, where 
 
 ## Credits
 
-**Project lead, script review and testing:** Nelynes
-
 This patch builds on the work of **Metal Dreamers** and is made with their blessing. Thank you for their English translation of [Metal Max 2: Reloaded](https://www.romhacking.net/translations/6375/) on the DS: MetalFan, Sai, Toyoch, cccmar, Sidier, Kzinssie and gamebunny. Some of my script's lines draw on their text, along with many of the names. The DS remake is almost its own game, so lines were changed where the original says something different.
 
 Thanks also to:
