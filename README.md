@@ -20,9 +20,14 @@
 3. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), choose your ROM and the patch, and apply it. Any other patcher that supports BPS files will also work.
 4. Play the patched ROM in your emulator, or your Super Famicom!
 
-| ![Garcia](docs/img/opening-garcia-bar-3x.png) | ![Critical](docs/img/battle-critical-hit-3x.png)| 
-| ![Opening](docs/img/opening-hired-guns-3x.png) | ![Status screen](docs/img/status-screen-title-3x.png)| 
-
+<p align="center">
+<img src="docs/img/opening-garcia-bar-3x.png" width="48%" alt="Garcia">
+<img src="docs/img/battle-critical-hit-3x.png" width="48%" alt="Critical Hit">
+</p>
+<p align="center">
+<img src="docs/img/opening-hired-guns-3x.png" width="48%" alt="Opening">
+<img src="docs/img/status-screen-title-3x.png" width="48%" alt="Status Screen">
+</p>
 
 ### Check your ROM
 
@@ -67,7 +72,7 @@ Thanks also to:
 
 The whole script is human made and human reviewed. I inspected every line by hand, including the ones I cross-referenced with the Metal Dreamers translations. I made all the additional pixel art, and supporting text. Creativity should stay with humans.
 
-An AI assistant was used only on the technical side. It helped me take the game apart, pointed me at the correct places to make changes. I barely know any Assembly. If I got stuck, or I created a huge date overflow, I asked for assistance fro overcome it. I wanted this patch to also serve as a tool for me to begin my journey into ROM hacking, and teach myself the tools. 
+An AI assistant was used only on the technical side and only if I failed first. It helped me take the game apart, pointed me at the correct places to make changes. I barely know any Assembly. If I got stuck, or I created a huge date overflow, I asked for assistance fro overcome it. I wanted this patch to also serve as a tool for me to begin my journey into ROM hacking, and teach myself the tools. 
 
 ## Terms
 
